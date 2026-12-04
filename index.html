@@ -12,7 +12,6 @@
  "@context": "https://schema.org",
  "@type": "Person",
  "name": "Francisco Gaál",
-  "image": "https://franciscogaal.com/francisco-gaal.jpg",
  "url": "https://franciscogaal.com/",
  "jobTitle": "Systems student",
  "address": {
@@ -37,34 +36,62 @@
 }
 </script>
 <style>
-body { margin: 0; }
-.banner { position: sticky; top: 0; background: #000 url(/banner.png) center / cover; text-shadow: 0 1px 3px rgba(0,0,0,.8); color: #fff; padding: 10px; text-align: center; font-weight: 700; font-size: 15px; }
-main { max-width: 600px; margin: 0 auto; padding: 30px 20px 70px; font-size: 15px; line-height: 1.4; }
-h1 { font-size: 30px; line-height: 1.2; }
-h2 { font-size: 18px; margin-top: 32px; }
-a { color: #09f; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #fff;
+  color: #000;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 16px;
+  line-height: 1.45;
+  min-height: 100dvh;
+}
+.wrap { padding: 20px 20px 96px; }
+@media (min-width: 640px) { .wrap { padding: 32px 40px 96px; } }
+@media (min-width: 1024px) { .wrap { padding: 40px 64px 96px; } }
+a { color: #000; text-decoration: underline; text-underline-offset: 2px; }
+a:visited { color: #000; }
+a:hover { color: #555; }
+header > * + * { margin-top: 8px; }
+.top { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+h1 { margin: 0; font-size: 28px; font-weight: 700; line-height: 1.25; }
+h1 a { color: #000; text-decoration: none; }
+h1 a:visited, h1 a:hover { color: #000; }
+.social { display: flex; align-items: center; gap: 12px; padding-top: 8px; }
+.social a { color: #000; text-decoration: none; }
+.social a:hover { color: #555; }
+.social svg { display: block; width: 20px; height: 20px; }
+.sub { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 24px; font-size: 16px; }
+.sub p { margin: 0; font-size: 15px; }
+hr { border: 0; border-top: 1px solid #999; margin: 16px 0 0; }
+main { padding-top: 24px; }
+main > p { margin: 0; }
+h2 { font-size: 22px; font-weight: 700; margin: 40px 0 24px; }
+ul { margin: 0; padding-left: 1.5rem; }
+li + li { margin-top: 12px; }
 footer { margin-top: 40px; }
-.intro { display: flex; align-items: center; gap: 16px; }
-.intro img { width: 80px; height: 80px; border-radius: 50%; }
-.intro h1 { margin: 0; }
 </style>
 </head>
 <body>
-<div class="banner">FRANCISCOGAAL.COM</div>
+<div class="wrap">
+<header>
+<div class="top">
+<h1><a href="/">Francisco Gaál</a></h1>
+<div class="social">
+<a href="https://www.linkedin.com/in/franciscogaal/" target="_blank" rel="noreferrer noopener" aria-label="LinkedIn" title="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>
+<a href="https://x.com/franciscogaal" target="_blank" rel="noreferrer noopener" aria-label="X" title="X"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.74l7.995-9.132L1.254 2.25H8.08l4.253 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+<a href="https://calendly.com/franciscogaal/" target="_blank" rel="noreferrer noopener" aria-label="Calendly" title="Calendly"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg></a>
+<a href="mailto:francisco@franciscogaal.com" aria-label="Email" title="Email"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a>
+</div>
+</div>
+<div class="sub">
+<nav>[ <b aria-current="page">home</b> ]</nav>
+<p>XXX XXX XXX | XXX@XXX</p>
+</div>
+<hr>
+</header>
 <main>
-<div class="intro"><img src="/francisco-gaal.jpg" alt="Francisco Gaál, Systems student at Universidad ORT Uruguay, Montevideo" width="80" height="80"><h1>Francisco Gaál</h1></div>
-<h2>About</h2>
-<ul>
-<li>Licenciatura en Sistemas student at Universidad ORT Uruguay</li>
-<li>Based in Montevideo, Uruguay</li>
-</ul>
-<h2>Links</h2>
-<ul>
-<li>LinkedIn: <a href="https://www.linkedin.com/in/franciscogaal/">linkedin.com/in/franciscogaal</a></li>
-<li>Email: <a href="mailto:francisco@franciscogaal.com">francisco@franciscogaal.com</a></li>
-<li>Calendly: <a href="https://calendly.com/franciscogaal/">calendly.com/franciscogaal</a></li>
-<li>X (formerly Twitter): <a href="https://x.com/franciscogaal">x.com/franciscogaal</a></li>
-</ul>
+<p>I am a student of Licenciatura en Sistemas at Universidad ORT Uruguay, based in Montevideo, Uruguay.</p>
 <h2>Experience</h2>
 <ul>
 <li><strong>Business Development Representative</strong>, KSI VISION<br>2025 to 2025, Montevideo, Uruguay</li>
@@ -89,5 +116,6 @@ footer { margin-top: 40px; }
 </ul>
 <footer>© 2026 Francisco Gaál</footer>
 </main>
+</div>
 </body>
 </html>
