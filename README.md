@@ -8,4 +8,3 @@ Two pages of hand-written HTML, each with a small inline style block. No JavaScr
 - `now/index.html` is the now page at [franciscogaal.com/now](https://franciscogaal.com/now/)
 - `CNAME` points GitHub Pages at the custom domain
 - `favicon.ico` and `apple-touch-icon.png` are the site icons
-- `lathe.png` is the footer image on every page

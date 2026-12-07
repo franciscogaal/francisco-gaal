@@ -47,12 +47,10 @@ body {
   font-size: 16px;
   line-height: 1.45;
   min-height: 100dvh;
-  display: flex;
-  flex-direction: column;
 }
-.wrap { flex: 1; padding: 20px 20px 32px; }
-@media (min-width: 640px) { .wrap { padding: 32px 40px 40px; } }
-@media (min-width: 1024px) { .wrap { padding: 40px 64px 48px; } }
+.wrap { padding: 20px 20px 96px; }
+@media (min-width: 640px) { .wrap { padding: 32px 40px 96px; } }
+@media (min-width: 1024px) { .wrap { padding: 40px 64px 96px; } }
 a { color: #000; text-decoration: underline; text-underline-offset: 2px; }
 a:visited { color: #000; }
 a:hover { color: #555; }
@@ -76,7 +74,6 @@ ul { margin: 0; padding-left: 1.5rem; }
 li + li { margin-top: 12px; }
 footer { margin-top: 64px; }
 footer hr { margin: 0; }
-.lathe { display: block; width: 100%; height: auto; flex-shrink: 0; }
 .foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding-top: 16px; }
 .foot p { margin: 0; }
 .foot .social { padding-top: 0; }
@@ -146,6 +143,5 @@ footer hr { margin: 0; }
 </div>
 </footer>
 </div>
-<img class="lathe" src="/lathe.png?v=2" width="2100" height="350" alt="black and white dithered photo of a lathe in a factory">
 </body>
 </html>
